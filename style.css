@@ -1,0 +1,73 @@
+body{
+    margin:0;
+}
+
+main {
+    display: flex;
+    min-height: 100vh;
+}
+
+.left-section{
+    width:35%;
+    background-image:url(images/halie-west-25xggax4bSA-unsplash.jpg);
+    color:white;
+    background-size: cover;
+    background-position: center;
+}
+
+.title{
+    display:flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 24px;
+    margin-top: 150px;
+}
+
+.title img {
+    width: 70px;
+}
+
+.right-section{
+    flex:1;
+    padding:40px;
+}
+
+.fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.fields > div {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #1d6fe0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+input:user-invalid {
+    border-color: red;
+}
+
+button {
+    margin-top: 30px;
+    padding: 16px 60px;
+    background-color: #596D48;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
